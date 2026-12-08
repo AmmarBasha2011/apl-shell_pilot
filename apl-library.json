@@ -1,0 +1,20 @@
+{
+  "name": "shell_pilot",
+  "package": "shell-pilot",
+  "version": "1.0.0",
+  "title": "مكتبة shell_pilot — مكتبة shell_pilot للغة APL للغة APL",
+  "description": "مكتبة shell_pilot للغة APL. كلمات عربية للغة APL تلف حزمة shell_pilot.",
+  "entry": "shell_pilot_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "shell-pilot"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "shell_pilot"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-shell_pilot"
+}
